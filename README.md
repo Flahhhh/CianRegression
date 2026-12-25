@@ -52,6 +52,7 @@ The final processed dataset has been published on Hugging Face. To ensure privac
 
 ---
 ## Project structure
+```
 CianRegression
 ├── data/
 |   └── data/parser.py         # Code for CIAN parsing
@@ -64,6 +65,7 @@ CianRegression
 └── api/
     ├── api/app.py             # Simple API logic
     └── api/models.py          # Data models for API
+```
 
 ---
 ## Get started(Windows)

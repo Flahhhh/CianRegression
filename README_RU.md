@@ -52,6 +52,7 @@
 
 ---
 ## Структура проекта
+```
 CianRegression
 ├── data/
 |   └── data/parser.py         # Код парсинга ЦИАН
@@ -64,7 +65,7 @@ CianRegression
 └── api/
     ├── api/app.py             # Простая логика работы api
     └── api/models.py          # Модели данных для api
-
+```
 ---
 ## Как запустить(Windows)
 1. Скачать проект
