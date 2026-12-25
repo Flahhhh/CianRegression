@@ -29,11 +29,13 @@
 ---
 ## Модель
 Обученная модель CatBoost с лучшими гиперпараметрами была опубликована на hugging_face.
+
 **Hugging_face**: [Model](https://huggingface.co/FFFLAX/real-estate-catboost-regressor)
 
 ---
 ## Анонимизированный датасет
 Итоговый обработанный датасет опубликован на hugging_face. В целях соблюдения конфиденциальности из него были удалены поля: `lat` и `lng`, но это не должно значительно сказаться на информативности датасета согласно анализу обученной модели в `notebooks/models.ipynb`.
+
 **Hugging_face**: [Dataset](https://huggingface.co/datasets/FFFLAX/real-estate-price-dataset)
 
 ---

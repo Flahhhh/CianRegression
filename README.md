@@ -29,11 +29,13 @@ This repository contains an end-to-end machine learning model designed to predic
 ---
 ## Model
 The trained CatBoost model with the best hyperparameters was published on Hugging Face.
+
 **Hugging_face**: [Model](https://huggingface.co/FFFLAX/real-estate-catboost-regressor)
 
 ---
 ## Anonymized dataset
 The final processed dataset has been published on Hugging Face. To ensure privacy, the `lat` and `lng` fields have been removed; however, based on an analysis of the trained model in `notebooks/models.ipynb`, this should not significantly impact the dataset's informativeness.
+
 **Hugging_face**: [Dataset](https://huggingface.co/datasets/FFFLAX/real-estate-price-dataset)
 
 ---
