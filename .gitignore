@@ -1,0 +1,7 @@
+*/catboost_info
+catboost_info
+.venv
+.idea
+results.csv
+results_processed.csv
+models/*
