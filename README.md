@@ -14,7 +14,7 @@ This repository contains an end-to-end machine learning model designed to predic
     * `depth`: **5**
 
 ---
-## Mitrics
+## Metrics
 |Metric|Value|
 |-|-|
 |**R²**|~0.86-0.88|
@@ -74,7 +74,7 @@ CianRegression
 https://github.com/Flahhhh/CianRegression.git
 cd CianRegression
 ```
-2. Create venv and install dependensies
+2. Create venv and install dependencies
 ```bash
 py -m venv venv
 venv\Scripts\activate
